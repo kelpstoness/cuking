@@ -100,7 +100,7 @@ Chatbot menggunakan *retrieval-augmented generation* (RAG) untuk mencari dokumen
 | Model | Indonesian RoBERTa dari `cuking-ai` | IndoBERT dari `cuking-ds` |
 | Hasil model | Positif, netral, atau negatif. Skor −1 hingga 1, padanan 0–100, tingkat keyakinan, dan penanda `needs_review`. | Positif atau negatif beserta tingkat keyakinan kelas terpilih. |
 | Konfigurasi backend | `MODEL_REVIEW_SENTIMENT_BASE_URL` dan header `X-Sentiment-Key` | `SENTIMENT_BASE_URL` dan header `X-API-Key` |
-| Dokumentasi API | [Swagger FundTest](https://artixz20-fundtest.hf.space/docs) | [Swagger FundRaise](https://artixz20-fundraise.hf.space/docs) |
+| Dokumentasi API | [Swagger Sentimen Analisis Form](https://artixz20-fundtest.hf.space/docs) | [Swagger Sentimen Analisis Customer Review](https://artixz20-fundraise.hf.space/docs) |
 
 Kedua layanan menerima `POST /predict` dengan isi JSON `{"text":"komentar pengguna"}`. Jika layanan gagal merespons atau ulasan kafe tidak memiliki komentar, backend menggunakan rating. Dalam kondisi ini, rating 1–2 menghasilkan label negatif, 3 netral, dan 4–5 positif. Label netral pada ulasan kafe juga dapat berasal dari koreksi manual admin.
 
